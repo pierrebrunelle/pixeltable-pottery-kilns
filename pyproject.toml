@@ -1,0 +1,20 @@
+[project]
+name = "pixeltable-pottery-kilns"
+version = "0.1.0"
+description = "A pottery studio's kiln firing log as a command-line tool: Pixeltable tables with Date and Timestamp primary keys, a cone-band UDF, schema evolution with pxt schema diff/update, and the pxt CLI for lookups, history and moves - built with Pixeltable"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+authors = [{ name = "Pierre Brunelle" }]
+keywords = ["pixeltable", "multimodal", "ai", "computed-columns", "data-infrastructure", "pottery-kilns"]
+dependencies = [
+    "pixeltable>=0.7.27",
+    "opentelemetry-sdk<1.46",
+    "opentelemetry-exporter-otlp-proto-http<1.46",
+    "opentelemetry-exporter-otlp-proto-grpc<1.46",
+]
+
+[project.urls]
+Homepage = "https://pixeltable.com"
+Documentation = "https://docs.pixeltable.com"
+Pixeltable = "https://github.com/pixeltable/pixeltable"

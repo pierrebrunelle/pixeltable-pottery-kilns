@@ -1,0 +1,8 @@
+firing_id,kiln_id,loaded_on,target_cone,peak_temp_c,duration_h,atmosphere,notes
+F-101,K1,2026-11-02,-4,1063,8.0,oxidation,bisque load
+F-102,K1,2026-11-06,6,1222,9.5,oxidation,glaze load with slow cool
+F-103,K2,2026-11-09,6,1218,10.0,oxidation,
+F-104,K3,2026-11-14,10,1285,13.5,reduction,body reduction at cone 012
+F-105,K4,2026-11-15,-6,1000,1.0,,raku workshop
+F-106,K2,2026-11-20,-4,1060,,,thermocouple dropped out
+F-107,K3,2026-11-28,11,1300,14.0,reduction,soda glaze test

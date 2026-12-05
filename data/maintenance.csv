@@ -1,0 +1,4 @@
+service_day,kiln_id,task,done
+2026-11-01,K1,replace elements,true
+2026-11-21,K2,replace thermocouple,true
+2026-12-12,K3,re-coat kiln shelves with kiln wash,false

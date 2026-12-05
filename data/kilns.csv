@@ -1,0 +1,5 @@
+kiln_id,name,fuel,max_cone
+K1,Skutt 1027,electric,10
+K2,L&L e23T,electric,10
+K3,Downdraft car kiln,gas,12
+K4,Raku barrel,propane,-6

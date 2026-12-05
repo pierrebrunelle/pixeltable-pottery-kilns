@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use or adapt this example app, please cite it using these metadata."
+type: software
+title: "pottery kilns CLI built with Pixeltable"
+abstract: "A pottery studio's kiln firing log as a command-line tool: Pixeltable tables with Date and Timestamp primary keys, a cone-band UDF, schema evolution with pxt schema diff/update, and the pxt CLI for lookups, history and moves."
+authors:
+  - given-names: "Pierre"
+    family-names: "Brunelle"
+repository-code: "https://github.com/pierrebrunelle/pixeltable-pottery-kilns"
+url: "https://pierrebrunelle.github.io/awesome-pixeltable-apps/"
+license: Apache-2.0
+version: "0.1.0"
+date-released: 2026-12-05
+keywords:
+  - "pixeltable"
+  - "pixeltable-example"
+  - "python"
+  - "cli"
+  - "pottery"
+  - "ceramics"
+  - "kiln"
+  - "multimodal"
+  - "ai"
+  - "data-infrastructure"
